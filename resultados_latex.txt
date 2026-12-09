@@ -1,0 +1,75 @@
+
+% DATOS REALES DESCARGADOS - Copia esto en tu documento LaTeX
+
+\subsection{Datos utilizados}
+
+\textbf{Información del conjunto de datos}:
+\begin{itemize}
+    \item \textbf{Fuente}: Yahoo Finance (BTC-USD)
+    \item \textbf{Período}: 2022-01-02 a 2025-12-02
+    \item \textbf{Observaciones}: 1431 días de trading
+    \item \textbf{Precio inicial}: \$47,686.81
+    \item \textbf{Precio final}: \$91,350.20
+    \item \textbf{Cambio total}: +91.56\%
+\end{itemize}
+
+\subsection{Estadísticas descriptivas de retornos (\%)}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Estadístico} & \textbf{Valor} \\
+\midrule
+Media & 0.0454 \\
+Desv. Estándar & 2.7163 \\
+Mínimo & -17.4053 \\
+Máximo & 13.5764 \\
+Mediana & -0.0229 \\
+Q1 (25\%) & -1.2044 \\
+Q3 (75\%) & 1.3031 \\
+Asimetría & -0.1554 \\
+Curtosis & 4.4258 \\
+\bottomrule
+\end{tabular}
+\caption{Estadísticas de retornos diarios Bitcoin (datos reales)}
+\label{tab:stats}
+\end{table}
+
+\textbf{Observaciones}:
+\begin{itemize}
+    \item Alta volatilidad (2.72\% diaria)
+    \item Curtosis elevada (4.43) indica colas pesadas
+    \item Asimetría negativa (-0.16) sugiere caídas más bruscas que subidas
+    \item Mayor caída: -17.41\% en un día
+    \item Mayor subida: 13.58\% en un día
+\end{itemize}
+
+% Eventos extremos
+\textbf{Mayores movimientos diarios}:
+
+Caídas más pronunciadas:
+\begin{enumerate}
+    \item 2022-06-13: -17.41\%
+    \item 2022-11-09: -15.49\%
+    \item 2022-05-09: -11.71\%
+    \item 2022-01-21: -10.96\%
+    \item 2022-08-19: -10.60\%
+\end{enumerate}
+
+Subidas más pronunciadas:
+\begin{enumerate}
+    \item 2022-02-28: 13.58\%
+    \item 2024-08-08: 11.46\%
+    \item 2022-02-04: 11.06\%
+    \item 2022-11-10: 10.20\%
+    \item 2022-09-09: 10.09\%
+\end{enumerate}
+
+\textbf{Análisis de volatilidad}:
+\begin{itemize}
+    \item Volatilidad actual (30d): 2.7186\%
+    \item Volatilidad promedio: 2.5763\%
+    \item Volatilidad máxima: 5.0596\%
+    \item Relación actual/promedio: 1.06x
+\end{itemize}
